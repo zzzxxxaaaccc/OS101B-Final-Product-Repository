@@ -1,0 +1,35 @@
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.exe
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.deps.json
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.runtimeconfig.json
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.dll
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.pdb
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.Form1.resources
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.vbproj.GenerateResource.cache
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.AssemblyInfoInputs.cache
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.AssemblyInfo.vb
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.vbproj.CoreCompileInputs.cache
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.dll
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\refint\MazeGame.dll
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.pdb
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.genruntimeconfig.cache
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\ref\MazeGame.dll
+C:\Users\lab608\Documents\BSCS3A\GV101B\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.Resources.resources
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.exe
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.deps.json
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.runtimeconfig.json
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.dll
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\bin\Debug\net10.0-windows\MazeGame.pdb
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.Form1.resources
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.Resources.resources
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.vbproj.GenerateResource.cache
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.AssemblyInfoInputs.cache
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.AssemblyInfo.vb
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.vbproj.CoreCompileInputs.cache
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.dll
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\refint\MazeGame.dll
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.pdb
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.genruntimeconfig.cache
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\ref\MazeGame.dll
+C:\Outside\idan dominic\BSCS3A\GV101AB - Graphics and Visual Computation\MazeGame\MazeGame\obj\Debug\net10.0-windows\MazeGame.vbproj.Up2Date
