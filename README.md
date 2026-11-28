@@ -2,7 +2,11 @@
 Final Product and Examination
 
 Memebers:
+
 Idan Dominic Lanuza
+
 Huan Francisco Marzan
-Jan Micheal Kyler Santos
+
+Jan Michael Kyler Santos
+
 Cyril Maynard Rodriguez
