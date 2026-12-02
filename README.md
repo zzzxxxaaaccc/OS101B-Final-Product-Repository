@@ -1,12 +1,10 @@
 # OS101B-Final-Product-Repository
 Final Product and Examination
+ 
+Development of a Real-Time Python GUI Previewing Environment for Tkinter and PyQt Applications 
 
 Memebers:
 
-Idan Dominic Lanuza
+Idan Dominic C. Lanuza
 
-Huan Francisco Marzan
-
-Jan Michael Kyler Santos
-
-Cyril Maynard Rodriguez
+Johanne Don F. Capili 
