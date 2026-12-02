@@ -1,0 +1,76 @@
+{
+  "name": "python-live-preview",
+  "displayName": "Python Live Preview (Tkinter & PyQt)",
+  "description": "Real-time, state-preserving live previewing for Python Tkinter and PyQt desktop GUIs. Save your .py file and the preview window updates in place.",
+  "version": "0.1.0",
+  "publisher": "capili-lanuza",
+  "license": "MIT",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Programming Languages", "Visualization", "Other"],
+  "keywords": ["python", "tkinter", "pyqt", "pyqt5", "pyqt6", "live preview", "hot reload", "gui"],
+  "activationEvents": ["onLanguage:python"],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "pythonLivePreview.start", "title": "Start Live Preview for Current File", "category": "Python Live Preview", "icon": "$(play)" },
+      { "command": "pythonLivePreview.stop", "title": "Stop Live Preview", "category": "Python Live Preview", "icon": "$(debug-stop)" },
+      { "command": "pythonLivePreview.refresh", "title": "Force Refresh Preview", "category": "Python Live Preview", "icon": "$(refresh)" },
+      { "command": "pythonLivePreview.benchmark", "title": "Run Benchmark (Automated Save-and-Reload Cycles)", "category": "Python Live Preview" },
+      { "command": "pythonLivePreview.showMetrics", "title": "Show Last Reload Metrics", "category": "Python Live Preview" },
+      { "command": "pythonLivePreview.installDependencies", "title": "Install Engine Dependencies (watchfiles, psutil)", "category": "Python Live Preview" }
+    ],
+    "menus": {
+      "editor/title": [
+        { "command": "pythonLivePreview.start", "when": "resourceLangId == python", "group": "navigation" }
+      ],
+      "commandPalette": [
+        { "command": "pythonLivePreview.start", "when": "editorLangId == python" }
+      ]
+    },
+    "keybindings": [
+      { "command": "pythonLivePreview.start", "key": "ctrl+alt+l", "when": "editorLangId == python" }
+    ],
+    "configuration": {
+      "title": "Python Live Preview",
+      "properties": {
+        "pythonLivePreview.pythonPath": {
+          "type": "string", "default": "",
+          "description": "Python interpreter used to run the preview engine. Empty = python.defaultInterpreterPath, then 'python'."
+        },
+        "pythonLivePreview.framework": {
+          "type": "string", "default": "auto", "enum": ["auto", "tkinter", "pyqt5", "pyqt6"],
+          "description": "GUI framework. 'auto' inspects the imports of the previewed file."
+        },
+        "pythonLivePreview.alwaysOnTop": {
+          "type": "boolean", "default": true,
+          "description": "Keep the preview window above other windows so it stays visible next to the editor."
+        },
+        "pythonLivePreview.debounceMs": {
+          "type": "number", "default": 40, "minimum": 0,
+          "description": "Wait this long after the last file event before reloading (lets editors finish writing)."
+        },
+        "pythonLivePreview.forcePolling": {
+          "type": "boolean", "default": false,
+          "description": "Use mtime polling instead of watchfiles (for network drives / unusual file systems)."
+        },
+        "pythonLivePreview.benchmarkCycles": {
+          "type": "number", "default": 30, "minimum": 1,
+          "description": "Number of save-and-reload cycles used by the benchmark command."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test:engine": "python -m unittest discover -s tests -p \"test_*.py\"",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "@types/vscode": "^1.80.0",
+    "@vscode/vsce": "^2.24.0",
+    "typescript": "^5.4.0"
+  }
+}
